@@ -1,0 +1,9 @@
+print("Welcome to DilDost Diary ❤️")
+mood = input("Aaj mood 1-5 mein batao: ")
+reason = input("Kyu aisa feel ho raha hai: ")
+
+file = open("mood.txt", "a") 
+file.write(f"Mood: {mood} | Reason: {reason}\n")
+file.close()
+
+print("Save ho gaya! Kal fir milte hain")
